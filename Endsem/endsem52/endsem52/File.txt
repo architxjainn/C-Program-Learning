@@ -1,0 +1,24 @@
+12 23 12 34 56 56 43 21 12 23 3 3 34 56 78 89 99 99 65 
+
+Number of time 12 appeared is: 3
+Number of time 23 appeared is: 2
+Number of time 34 appeared is: 2
+Number of time 56 appeared is: 3
+Number of time 43 appeared is: 1
+Number of time 21 appeared is: 1
+Number of time 3 appeared is: 2
+Number of time 78 appeared is: 1
+Number of time 89 appeared is: 1
+Number of time 99 appeared is: 2
+Number of time 65 appeared is: 1
+Number of time 12 appeared is: 3
+Number of time 23 appeared is: 2
+Number of time 34 appeared is: 2
+Number of time 56 appeared is: 3
+Number of time 43 appeared is: 1
+Number of time 21 appeared is: 1
+Number of time 3 appeared is: 2
+Number of time 78 appeared is: 1
+Number of time 89 appeared is: 1
+Number of time 99 appeared is: 2
+Number of time 65 appeared is: 1
